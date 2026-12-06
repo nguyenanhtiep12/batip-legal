@@ -21,6 +21,10 @@ Lịch sử sạc, tên và kết quả bài kiểm tra, cài đặt và dữ li
 
 Nếu bạn sao chép kết quả CSV, app đặt bản sao vào bảng nhớ tạm của thiết bị. Bạn tự chọn nơi dán hoặc chia sẻ. Các bản sao đã đưa ra ngoài ứng dụng nằm dưới quyền kiểm soát của bạn.
 
+## Mua và khôi phục trên Google Play
+
+Trên Android, Google Play xử lý giao dịch mua một lần và khôi phục quyền đã mua. Hi Battery nhận trạng thái và dữ liệu xác minh giao dịch từ Google Play. Ứng dụng xác minh giao dịch trên thiết bị và dùng mã giao dịch để xác nhận với Google Play. Trạng thái mở khóa và thời điểm bắt đầu 25 ngày dùng thử kiểm tra sạc được lưu trên thiết bị. Hi Battery không truy cập thông tin thẻ bạn nhập trong Google Play hoặc gửi dữ liệu giao dịch đến máy chủ BaTip. Google xử lý dữ liệu thanh toán theo [Chính sách quyền riêng tư của Google](https://policies.google.com/privacy).
+
 ## Thời hạn lưu và xóa dữ liệu
 
 Lịch sử tự động giữ tối đa 400 ngày trong giới hạn dung lượng của app. Các bài kiểm tra có tên được lưu cho đến khi bạn xóa. Bạn có thể xóa từng mục được hỗ trợ trong app. Xóa dữ liệu ứng dụng trên Android hoặc xóa hẳn ứng dụng khỏi thiết bị sẽ xóa dữ liệu cục bộ. App không lưu bản sao trên máy chủ của BaTip.
