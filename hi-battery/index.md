@@ -5,6 +5,10 @@ permalink: /hi-battery/
 
 # Chính sách quyền riêng tư của Hi Battery
 
+[Read this policy in English](#en)
+
+Cập nhật ngày 07/12/2026.
+
 Hi Battery là ứng dụng của BaTip để xem thông tin pin và thiết bị, theo dõi các lần sạc và so sánh bộ sạc. Chính sách này áp dụng cho Hi Battery trên iOS và Android.
 
 ## Dữ liệu ứng dụng sử dụng
@@ -17,9 +21,20 @@ Lịch sử tự động và cảnh báo chỉ hoạt động khi app đang mở
 
 ## Lưu trữ, thu thập và chia sẻ
 
-Lịch sử sạc, tên và kết quả bài kiểm tra, cài đặt và dữ liệu tham chiếu bạn nhập được lưu trong vùng riêng của ứng dụng trên thiết bị. Hi Battery không có tài khoản, quảng cáo, máy chủ thu thập dữ liệu hoặc SDK phân tích. Ứng dụng không gửi số liệu pin, thông tin thiết bị, lịch sử sạc hoặc cài đặt cho BaTip hay bên thứ ba.
+Lịch sử sạc, các mẫu đo của bài kiểm tra, tên và kết quả bài kiểm tra, cài đặt và dữ liệu tham chiếu bạn nhập được lưu trong vùng riêng của ứng dụng trên thiết bị. Bạn có thể dùng Hi Battery mà không cần tạo tài khoản.
 
 Nếu bạn sao chép kết quả CSV, app đặt bản sao vào bảng nhớ tạm của thiết bị. Bạn tự chọn nơi dán hoặc chia sẻ. Các bản sao đã đưa ra ngoài ứng dụng nằm dưới quyền kiểm soát của bạn.
+
+## Chia sẻ số liệu sử dụng và báo cáo sự cố
+
+Các phiên bản có Firebase cung cấp tùy chọn **Chia sẻ số liệu sử dụng và báo cáo sự cố** trong **Cài đặt**. Tùy chọn này mặc định tắt. Bạn có thể đổi lựa chọn bất cứ lúc nào và vẫn dùng các tính năng của app khi tắt chia sẻ.
+
+Khi bật chia sẻ, các dịch vụ sau xử lý dữ liệu chẩn đoán của app.
+
+- **Google Analytics cho Firebase** nhận sự kiện mở app, phiên sử dụng, lượt mở màn hình và thao tác trong app, cùng phiên bản app, thông tin thiết bị và mã định danh ngẫu nhiên theo lượt cài. Google Analytics có thể suy ra vị trí gần đúng, chẳng hạn thành phố hoặc quốc gia, từ địa chỉ IP. Trên Android, sự kiện có thể gồm kết quả mua hoặc khôi phục, mã phản hồi Google Play và thông tin sản phẩm đã mua như mã sản phẩm, giá và đơn vị tiền tệ.
+- **Firebase Crashlytics** nhận báo cáo sự cố và lỗi có thể khôi phục, gồm dấu vết lỗi, trạng thái kỹ thuật của app và thiết bị tại thời điểm lỗi, thông tin phiên, mã định danh cài đặt dùng cho chẩn đoán và một số thao tác trước lỗi. Báo cáo có thể kèm thông tin hệ điều hành, mẫu máy, tình trạng bộ nhớ, lưu trữ hoặc pin tại thời điểm xảy ra lỗi. App bắt đầu gửi báo cáo sự cố sau khi được mở lại với tùy chọn chia sẻ đang bật.
+
+BaTip dùng dữ liệu này để hiểu cách các tính năng được sử dụng, cải thiện độ ổn định và chẩn đoán lỗi, kể cả lỗi giao dịch. Dữ liệu được mã hóa khi truyền đến Google. Cài đặt thu thập mã quảng cáo và cá nhân hóa quảng cáo đã được tắt. Các sự kiện mà Hi Battery ghi vào Firebase loại trừ số đo của bài kiểm tra sạc, tên bài kiểm tra, dữ liệu bạn nhập, email, thông tin thẻ và mã xác minh giao dịch. [Quyền riêng tư và bảo mật của Firebase](https://firebase.google.com/support/privacy) · [Cách Google sử dụng dữ liệu](https://policies.google.com/technologies/partner-sites)
 
 ## Mua và khôi phục trên Google Play
 
@@ -27,8 +42,57 @@ Trên Android, Google Play xử lý giao dịch mua một lần và khôi phục
 
 ## Thời hạn lưu và xóa dữ liệu
 
-Lịch sử tự động giữ tối đa 400 ngày trong giới hạn dung lượng của app. Các bài kiểm tra có tên được lưu cho đến khi bạn xóa. Bạn có thể xóa từng mục được hỗ trợ trong app. Xóa dữ liệu ứng dụng trên Android hoặc xóa hẳn ứng dụng khỏi thiết bị sẽ xóa dữ liệu cục bộ. App không lưu bản sao trên máy chủ của BaTip.
+Lịch sử tự động giữ tối đa 400 ngày trong giới hạn dung lượng của app. Các bài kiểm tra có tên được lưu cho đến khi bạn xóa. Bạn có thể xóa từng mục được hỗ trợ trong app. Xóa dữ liệu ứng dụng trên Android hoặc xóa hẳn ứng dụng khỏi thiết bị sẽ xóa dữ liệu cục bộ.
+
+Bạn có thể tắt chia sẻ trong Cài đặt để dừng gửi dữ liệu mới. Dữ liệu đã gửi được lưu theo [cài đặt lưu giữ của Google Analytics](https://support.google.com/analytics/answer/7667196) và [quy định lưu giữ của Firebase Crashlytics](https://firebase.google.com/support/privacy). Firebase lưu dấu vết sự cố và các mã định danh liên quan trong 90 ngày trước khi bắt đầu xóa khỏi hệ thống. Bạn có thể hỏi BaTip về các tùy chọn xóa dữ liệu đã gửi.
 
 ## Liên hệ
 
 Nếu chủ động gửi email hỗ trợ, bạn cung cấp cho BaTip địa chỉ email và nội dung bạn chọn gửi. BaTip dùng thông tin đó để trả lời và xử lý yêu cầu. Bạn có thể gửi câu hỏi về quyền riêng tư hoặc yêu cầu xóa thư hỗ trợ tới [BaTip Support](https://support.batip.app/).
+
+<a id="en"></a>
+
+# Hi Battery Privacy Policy
+
+Updated December 7, 2026.
+
+Hi Battery is a BaTip app for viewing battery and device information, recording charging sessions, and comparing chargers. This policy covers Hi Battery on iOS and Android.
+
+## Data the app uses
+
+The app displays the battery level, charging status, and device information that your operating system provides. It uses this information to record charging sessions while the app is open. Available measurements vary by device and operating system. The app displays your connection type and traffic counters from your device.
+
+On Android, the app can read battery electrical measurements and temperature when the device makes them available. On iOS, the app uses changes in battery level to monitor charging speed and shows the thermal status reported by the system. When reference battery energy is available for your device model or entered by you, the app can estimate power into the battery and label the result as an estimate. You can enter Maximum Capacity to adjust the reference.
+
+Automatic history and alerts work while the app is open. When you start a charging speed test, the app can continue taking battery samples after you lock the screen or switch apps, within the time allowed by the operating system and the test's original deadline. The samples are saved on your device. On supported iPhones, Live Activities display charging information. They do not use server push notifications.
+
+## Storage, collection, and sharing
+
+Charging history, test samples, test names and results, settings, and reference values you enter are stored in the app's private storage on your device. You can use Hi Battery without creating an account.
+
+When you copy results as CSV, the app places a copy on the device clipboard. You choose where to paste or share it and control any copies you take out of the app.
+
+## Sharing usage data and crash reports
+
+Versions with Firebase have a **Share usage analytics and crash reports** option in **Settings**. It is off by default. You can change your choice at any time and keep using the app's features with sharing turned off.
+
+When you enable sharing, the following services process diagnostics data.
+
+- **Google Analytics for Firebase** receives app launch, session, screen view, and interaction events, along with app version, device information, and a random identifier for the app installation. Google Analytics may derive approximate location, such as city or country, from the IP address. On Android, events may include purchase or restore outcomes, Google Play response codes, and details about purchased products such as the product ID, price, and currency.
+- **Firebase Crashlytics** receives reports of crashes and recoverable errors. Reports can include stack traces, technical information about the app and device at the time of the error, session details, a diagnostic installation identifier, and some interactions before the error. They may include the operating system, device model, memory, storage, or battery status at the time of the error. The app starts sending crash reports after it is reopened with sharing enabled.
+
+BaTip uses this data to understand feature usage, improve stability, and diagnose issues, including purchase errors. The data is encrypted in transit to Google. Advertising identifier collection and ads personalization are disabled. Events recorded by Hi Battery in Firebase exclude charging test measurements, test names, values you enter, email addresses, card details, and purchase verification tokens. [Firebase Privacy and Security](https://firebase.google.com/support/privacy) · [How Google uses information](https://policies.google.com/technologies/partner-sites)
+
+## Purchases and restores on Google Play
+
+On Android, Google Play handles the one-time purchase and restores previous purchases. Hi Battery receives purchase status and verification data from Google Play. The app verifies the purchase on your device and uses the purchase token to acknowledge it with Google Play. The unlock status and start of the 25-day charging-test trial are stored on your device. Hi Battery does not access card details you enter in Google Play or send purchase verification data to BaTip servers. Google handles payment data under its privacy policy. [Google Privacy Policy](https://policies.google.com/privacy)
+
+## Retention and deletion
+
+Automatic history is kept for up to 400 days within the app's storage limits. Named tests are kept until you delete them. You can delete supported items in the app. Clearing app data on Android or uninstalling the app removes local data.
+
+You can turn off sharing in Settings to stop sending new data. Previously sent data is retained according to the [Google Analytics retention settings](https://support.google.com/analytics/answer/7667196) and [Firebase Crashlytics retention practices](https://firebase.google.com/support/privacy). Firebase keeps crash stack traces and associated identifiers for 90 days before starting to remove them from its systems. You can ask BaTip about deletion options for previously sent data.
+
+## Contact
+
+When you email support, BaTip receives your email address and the content you choose to send. BaTip uses it to reply and handle your request. Contact [BaTip Support](https://support.batip.app/) with privacy questions or to request deletion of support emails.
