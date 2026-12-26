@@ -7,7 +7,7 @@ permalink: /hi-battery/
 
 [Read this policy in English](#en)
 
-Cập nhật ngày 23/12/2026.
+Cập nhật ngày 26/12/2026.
 
 Hi Battery là ứng dụng của BaTip để xem thông tin pin và thiết bị, theo dõi các lần sạc và so sánh bộ sạc. Chính sách này áp dụng cho Hi Battery trên iOS và Android.
 
@@ -27,12 +27,16 @@ Nếu bạn sao chép kết quả CSV, app đặt bản sao vào bảng nhớ t�
 
 ## Chia sẻ số liệu sử dụng và báo cáo sự cố
 
-Các phiên bản có Firebase cung cấp tùy chọn **Chia sẻ số liệu sử dụng và báo cáo sự cố** trong **Cài đặt**. Tùy chọn này mặc định tắt. Bạn có thể đổi lựa chọn bất cứ lúc nào và vẫn dùng các tính năng của app khi tắt chia sẻ.
+Nếu trong **Cài đặt** có mục **Thống kê sử dụng**, Hi Battery trên iOS và Android mặc định bật thống kê khi chưa có lựa chọn được lưu. Firebase có thể nhận sự kiện ngay từ lần đầu bạn mở app. Bạn có thể tắt thống kê bất cứ lúc nào và tiếp tục dùng các tính năng của app. Tắt thống kê cũng dừng gửi báo cáo sự cố. Bật lại thống kê chỉ bật lại số liệu sử dụng.
 
-Khi bật chia sẻ, các dịch vụ sau xử lý dữ liệu chẩn đoán của app.
+**Gửi báo cáo sự cố** là tùy chọn riêng, mặc định tắt khi cài mới. Bạn có thể bật hoặc tắt mục này khi thống kê đang bật. Khi nâng cấp từ bản có một công tắc chung, app giữ lựa chọn đã lưu cho cả hai mục. Nếu bạn đã tắt chia sẻ, cả hai vẫn tắt.
 
-- **Google Analytics cho Firebase** nhận sự kiện mở app, phiên sử dụng, lượt mở màn hình và thao tác trong app, cùng phiên bản app, thông tin thiết bị và mã định danh ngẫu nhiên theo lượt cài. Google Analytics có thể suy ra vị trí gần đúng, chẳng hạn thành phố hoặc quốc gia, từ địa chỉ IP. Trên Android, sự kiện có thể gồm kết quả mua hoặc khôi phục, mã phản hồi Google Play và thông tin sản phẩm đã mua như mã sản phẩm, giá và đơn vị tiền tệ.
-- **Firebase Crashlytics** nhận báo cáo sự cố và lỗi có thể khôi phục, gồm dấu vết lỗi, trạng thái kỹ thuật của app và thiết bị tại thời điểm lỗi, thông tin phiên, mã định danh cài đặt dùng cho chẩn đoán và một số thao tác trước lỗi. Báo cáo có thể kèm thông tin hệ điều hành, mẫu máy, tình trạng bộ nhớ, lưu trữ hoặc pin tại thời điểm xảy ra lỗi. App bắt đầu gửi báo cáo sự cố sau khi được mở lại với tùy chọn chia sẻ đang bật.
+Ở các bản cũ có một công tắc **Chia sẻ số liệu sử dụng và báo cáo sự cố**, cả hai mục mặc định tắt.
+
+Các dịch vụ dưới đây nhận dữ liệu theo cài đặt tương ứng.
+
+- **Google Analytics cho Firebase** nhận sự kiện mở app, phiên sử dụng, lượt mở màn hình và thao tác trong app (như mở chú thích hoặc đổi đơn vị RAM), cùng phiên bản app, thông tin thiết bị và mã định danh ngẫu nhiên theo lượt cài. Google Analytics có thể suy ra vị trí gần đúng, chẳng hạn thành phố hoặc quốc gia, từ địa chỉ IP. Trên Android, sự kiện có thể gồm kết quả mua hoặc khôi phục, mã phản hồi Google Play và thông tin sản phẩm đã mua như mã sản phẩm, giá và đơn vị tiền tệ.
+- **Firebase Crashlytics** nhận báo cáo sự cố và lỗi có thể khôi phục, gồm dấu vết lỗi, trạng thái kỹ thuật của app và thiết bị tại thời điểm lỗi, thông tin phiên, mã định danh cài đặt dùng cho chẩn đoán và một số thao tác trước lỗi. Báo cáo có thể kèm thông tin hệ điều hành, mẫu máy, tình trạng bộ nhớ, lưu trữ hoặc pin tại thời điểm xảy ra lỗi. App bắt đầu gửi báo cáo sự cố sau khi được mở lại với tùy chọn gửi báo cáo sự cố đang bật.
 
 BaTip dùng dữ liệu này để hiểu cách các tính năng được sử dụng, cải thiện độ ổn định và chẩn đoán lỗi, kể cả lỗi giao dịch. Dữ liệu được mã hóa khi truyền đến Google. BaTip đã tắt tính năng thu thập mã quảng cáo và cá nhân hóa quảng cáo trong Firebase. Các sự kiện mà Hi Battery ghi vào Firebase loại trừ số đo của bài kiểm tra sạc, tên bài kiểm tra, dữ liệu bạn nhập, email, thông tin thẻ và mã xác minh giao dịch. [Quyền riêng tư và bảo mật của Firebase](https://firebase.google.com/support/privacy) · [Cách Google sử dụng dữ liệu](https://policies.google.com/technologies/partner-sites)
 
@@ -61,7 +65,7 @@ Trên Android, Google Play xử lý giao dịch mua một lần và khôi phục
 
 Lịch sử tự động giữ tối đa 400 ngày trong giới hạn dung lượng của app. Các bài kiểm tra có tên được lưu cho đến khi bạn xóa. Bạn có thể xóa từng mục được hỗ trợ trong app. Xóa dữ liệu ứng dụng trên Android hoặc xóa hẳn ứng dụng khỏi thiết bị sẽ xóa dữ liệu cục bộ.
 
-Bạn có thể tắt chia sẻ trong Cài đặt để dừng gửi số liệu sử dụng và báo cáo sự cố mới qua Firebase. Dữ liệu đã gửi được lưu theo [cài đặt lưu giữ của Google Analytics](https://support.google.com/analytics/answer/7667196) và [quy định lưu giữ của Firebase Crashlytics](https://firebase.google.com/support/privacy). Firebase lưu dấu vết sự cố và các mã định danh liên quan trong 90 ngày trước khi bắt đầu xóa khỏi hệ thống. Bạn có thể hỏi BaTip về các tùy chọn xóa dữ liệu đã gửi.
+Bạn có thể tắt thống kê sử dụng trong Cài đặt để dừng gửi số liệu sử dụng và báo cáo sự cố mới qua Firebase. Dữ liệu đã gửi được lưu theo [cài đặt lưu giữ của Google Analytics](https://support.google.com/analytics/answer/7667196) và [quy định lưu giữ của Firebase Crashlytics](https://firebase.google.com/support/privacy). Firebase lưu dấu vết sự cố và các mã định danh liên quan trong 90 ngày trước khi bắt đầu xóa khỏi hệ thống. Bạn có thể hỏi BaTip về các tùy chọn xóa dữ liệu đã gửi.
 
 ## Liên hệ
 
@@ -71,7 +75,7 @@ Nếu chủ động gửi email hỗ trợ, bạn cung cấp cho BaTip địa ch
 
 # Hi Battery Privacy Policy
 
-Updated December 23, 2026.
+Updated December 26, 2026.
 
 Hi Battery is a BaTip app for viewing battery and device information, recording charging sessions, and comparing chargers. This policy covers Hi Battery on iOS and Android.
 
@@ -91,12 +95,16 @@ When you copy results as CSV, the app places a copy on the device clipboard. You
 
 ## Sharing usage data and crash reports
 
-Versions with Firebase have a **Share usage analytics and crash reports** option in **Settings**. It is off by default. You can change your choice at any time and keep using the app's features with sharing turned off.
+If **Settings** shows **Usage analytics**, Hi Battery on iOS and Android enables analytics by default when there is no saved choice. Firebase can receive events from the first time you open the app. You can turn analytics off at any time and continue using the app’s features. Turning analytics off also stops crash reporting. Turning analytics back on enables usage analytics alone.
 
-When you enable sharing, the following services process diagnostics data.
+**Send crash reports** is a separate setting that defaults to off on new installations. You can change it while usage analytics is on. When you upgrade from a version with a single switch, the app keeps your saved choice for both settings. If you had turned sharing off, both stay off.
 
-- **Google Analytics for Firebase** receives app launch, session, screen view, and interaction events, along with app version, device information, and a random identifier for the app installation. Google Analytics may derive approximate location, such as city or country, from the IP address. On Android, events may include purchase or restore outcomes, Google Play response codes, and details about purchased products such as the product ID, price, and currency.
-- **Firebase Crashlytics** receives reports of crashes and recoverable errors. Reports can include stack traces, technical information about the app and device at the time of the error, session details, a diagnostic installation identifier, and some interactions before the error. They may include the operating system, device model, memory, storage, or battery status at the time of the error. The app starts sending crash reports after it is reopened with sharing enabled.
+In older versions with a single **Share usage analytics and crash reports** switch, both services are off by default.
+
+The following services receive data according to the corresponding settings.
+
+- **Google Analytics for Firebase** receives app launch, session, screen view, and interaction events (such as opening a help panel or changing the RAM unit), along with app version, device information, and a random identifier for the app installation. Google Analytics may derive approximate location, such as city or country, from the IP address. On Android, events may include purchase or restore outcomes, Google Play response codes, and details about purchased products such as the product ID, price, and currency.
+- **Firebase Crashlytics** receives reports of crashes and recoverable errors. Reports can include stack traces, technical information about the app and device at the time of the error, session details, a diagnostic installation identifier, and some interactions before the error. They may include the operating system, device model, memory, storage, or battery status at the time of the error. The app starts sending crash reports after it is reopened with crash reporting enabled.
 
 BaTip uses this data to understand feature usage, improve stability, and diagnose issues, including purchase errors. The data is encrypted in transit to Google. BaTip has disabled advertising identifier collection and ads personalization in Firebase. Events recorded by Hi Battery in Firebase exclude charging test measurements, test names, values you enter, email addresses, card details, and purchase verification tokens. [Firebase Privacy and Security](https://firebase.google.com/support/privacy) · [How Google uses information](https://policies.google.com/technologies/partner-sites)
 
@@ -125,7 +133,7 @@ On Android, Google Play handles the one-time purchase and restores previous purc
 
 Automatic history is kept for up to 400 days within the app's storage limits. Named tests are kept until you delete them. You can delete supported items in the app. Clearing app data on Android or uninstalling the app removes local data.
 
-You can turn off sharing in Settings to stop sending new usage analytics and crash reports through Firebase. Previously sent data is retained according to the [Google Analytics retention settings](https://support.google.com/analytics/answer/7667196) and [Firebase Crashlytics retention practices](https://firebase.google.com/support/privacy). Firebase keeps crash stack traces and associated identifiers for 90 days before starting to remove them from its systems. You can ask BaTip about deletion options for previously sent data.
+You can turn off usage analytics in Settings to stop sending new usage analytics and crash reports through Firebase. Previously sent data is retained according to the [Google Analytics retention settings](https://support.google.com/analytics/answer/7667196) and [Firebase Crashlytics retention practices](https://firebase.google.com/support/privacy). Firebase keeps crash stack traces and associated identifiers for 90 days before starting to remove them from its systems. You can ask BaTip about deletion options for previously sent data.
 
 ## Contact
 
